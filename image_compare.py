@@ -137,7 +137,7 @@ if similarity_score > 0.90:
 
 elif similarity_score > 0.75:
 
-    print("High Semantic Similarity")
+    print("medium to High Semantic Similarity")
 
 elif similarity_score > 0.50:
 

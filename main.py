@@ -1,3 +1,3 @@
-import arithematic_calculator
+import arithematic_calculator as ac 
 
-print(arithematic_calculator.add(10, 20))
+print(ac.add(10, 20))
